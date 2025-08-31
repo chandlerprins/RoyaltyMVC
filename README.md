@@ -51,7 +51,7 @@ This tool ensures that the royal heritage is never lost to history, and it bring
 1. Clone the repository:
 
    ```bash
-   git clone <YOUR_REPO_LINK>
+   git clone <https://github.com/chandlerprins/RoyaltyMVC.git>
    ```
 2. Open the solution in Visual Studio.
 3. Build and run the project.
@@ -77,7 +77,3 @@ Contributions are welcome! Whether you want to add a new feature, fix a bug, or 
 ## 🎉 Acknowledgements
 
 This project was inspired by **The House of Windsor** and the timeless fascination with monarchy, lineage, and royal heritage.
-
-
-
-Do you want me to do that next?
