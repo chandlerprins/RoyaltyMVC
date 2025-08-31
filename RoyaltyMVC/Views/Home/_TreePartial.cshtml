@@ -1,0 +1,17 @@
+﻿@model RoyaltyMVC.Models.FamilyNode
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&display=swap" rel="stylesheet">
+
+<ul class="tree">
+    <li>
+        <div class="node">@Model.Member.Name <span class="small">(@Model.Member.DateOfBirth)</span></div>
+        @if (Model.Children.Any())
+        {
+            <ul>
+                @foreach (var c in Model.Children)
+                {
+                    @await Html.PartialAsync("_TreePartial", c)
+                }
+            </ul>
+        }
+    </li>
+</ul>
